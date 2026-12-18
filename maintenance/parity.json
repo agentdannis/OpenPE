@@ -1,0 +1,107 @@
+[
+  {
+    "net": "PGND",
+    "layer": "F.Cu",
+    "openpe": 2,
+    "kicad": 2,
+    "xor_mm2": 17.365883521866
+  },
+  {
+    "net": "VBUS",
+    "layer": "F.Cu",
+    "openpe": 1,
+    "kicad": 1,
+    "xor_mm2": 0.001620511229
+  },
+  {
+    "net": "VOUT",
+    "layer": "F.Cu",
+    "openpe": 1,
+    "kicad": 1,
+    "xor_mm2": 0.001620511229
+  },
+  {
+    "net": "CLAMP",
+    "layer": "F.Cu",
+    "openpe": 1,
+    "kicad": 1,
+    "xor_mm2": 0.0075396691135
+  },
+  {
+    "net": "VBUS",
+    "layer": "F.Cu",
+    "openpe": 1,
+    "kicad": 1,
+    "xor_mm2": 0.002705085316
+  },
+  {
+    "net": "SGND",
+    "layer": "F.Cu",
+    "openpe": 1,
+    "kicad": 1,
+    "xor_mm2": 4.4362771368275
+  },
+  {
+    "net": "SEC",
+    "layer": "F.Cu",
+    "openpe": 1,
+    "kicad": 1,
+    "xor_mm2": 0.001620511229
+  },
+  {
+    "net": "VOUT",
+    "layer": "F.Cu",
+    "openpe": 1,
+    "kicad": 1,
+    "xor_mm2": 0.002471165916
+  },
+  {
+    "net": "VOUT",
+    "layer": "B.Cu",
+    "openpe": 1,
+    "kicad": 1,
+    "xor_mm2": 0.001620511229
+  },
+  {
+    "net": "CLAMP",
+    "layer": "B.Cu",
+    "openpe": 1,
+    "kicad": 1,
+    "xor_mm2": 0.001620511229
+  },
+  {
+    "net": "SEC",
+    "layer": "B.Cu",
+    "openpe": 1,
+    "kicad": 1,
+    "xor_mm2": 0.002471165916
+  },
+  {
+    "net": "SEC",
+    "layer": "B.Cu",
+    "openpe": 1,
+    "kicad": 1,
+    "xor_mm2": 0.002471165916
+  },
+  {
+    "net": "SGND",
+    "layer": "B.Cu",
+    "openpe": 1,
+    "kicad": 1,
+    "xor_mm2": 4.1423560894445
+  },
+  {
+    "net": "PGND",
+    "layer": "B.Cu",
+    "openpe": 2,
+    "kicad": 2,
+    "xor_mm2": 5.148014913155
+  },
+  {
+    "net": "VBUS",
+    "layer": "B.Cu",
+    "openpe": 1,
+    "kicad": 1,
+    "xor_mm2": 0.002471165916
+  }
+]

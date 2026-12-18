@@ -67,3 +67,7 @@ This version has breaking changes — APIs, conventions, and file structure may 
 This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
 
 <!-- END:nextjs-agent-rules -->
+
+## Fork maintenance
+
+Use the native OpenPE capability catalog first. Record workflow friction, missing capabilities and verified geometric differences in [maintenance/operations.cue](maintenance/operations.cue). Follow [maintenance/README.md](maintenance/README.md) for reproduction and validation. Keep private designs and credentials outside this public repository.
